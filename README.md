@@ -17,7 +17,6 @@ I work on building and securing the Apple fleet at **Exelixis**. My focus is mak
 
 - Jamf Pro management and automation
 - macOS endpoint security and compliance integrations
-- AWS EC2 Mac provisioning and MDM enrollment
 - Tools and workflows for managing Apple devices at scale
 
 ---
@@ -28,7 +27,6 @@ I work on building and securing the Apple fleet at **Exelixis**. My focus is mak
 ![Jamf](https://img.shields.io/badge/Jamf_Pro-4C8BF5?style=flat-square&logo=apple&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=icloud&logoColor=FF9900)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
